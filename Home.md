@@ -7,7 +7,8 @@ https://data-journalism.github.io/dj2017/attendance.htm
 
 ## 参加第一届计算传播学论坛同学
 
-曹颖、王君梁、张苏涵、牟萌、张天娇、薛语寒、李亦云、李月、李昕、罗淇文
+9月24日 费彝民楼四楼
+
 
 ## Processing Examples
 - [Tree](http://data-journalism.github.io/dj2017/vis/tree/) Source: http://processing.org/tutorials/
