@@ -15,7 +15,7 @@ https://data-journalism.github.io/dj2017/attendance.htm
 
 # 《数据新闻》2016课程
 
-南京大学新闻传播学院数据新闻2016课程
+南京大学新闻传播学院数据新闻dj2017课程
 
 
 | week          | topic         | note  |
