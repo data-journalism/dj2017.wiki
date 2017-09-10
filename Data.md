@@ -1,1 +1,2 @@
 - awesome-public-datasets https://github.com/caesar0301/awesome-public-datasets
+- 第三届数据新闻比赛 http://file.caixin.com/datanews_mobile/competition2017/
