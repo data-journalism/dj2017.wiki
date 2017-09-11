@@ -216,24 +216,13 @@ read.csv("C:/targets.csv")
 
 ## 第一次课堂作业
 - 注册一个Github账号（一个小组只需要一个账号，注意需要邮箱验证📮）
-- 点击课程代码仓库[dj2017](https://github.com/data-journalism/dj2017)右上角的***“Fork”***按钮复制到自己的github页面
+- 点击课程代码仓库[dj2017](https://github.com/data-journalism/dj2017)右上角的***“watch”***按钮关注。
+- 进入https://github.com/data-journalism/dj2017/issues， 点击new issue按钮。
+- 输入小组名称做标题
+- 输入成员姓名+学号做标题，例如：
 
-![](https://raw.githubusercontent.com/chengjun/dj2017/gh-pages/homework/chengjunwang/Snip20160908_9.png)
+    - 张三 1601201
+    - 李四 1601202
+    - 王五 1601203
 
-- 首先，输入你们的groupname，比如chengjunwang
-- 然后，输入***“/”***符号
-- 最后，输入***“homework1.md”***
-- 在homework1当中，介绍小组成员名单，学号，邮箱
-    - 关于markdown的介绍 https://en.wikipedia.org/wiki/Markdown
-- 点击***Commit new file***
-
-![](https://raw.githubusercontent.com/data-journalism/dj2017/gh-pages/homework/chengjunwang/Snip20160908_10.png)
-
-- 回到自己的github仓库网页，检查提交结果。
-- 在自己的github仓库网页点击pull request将修改提交给data-journalism/dj2017
-    - 依次点击**new pull request**-->**Create pull request**
-    - 然后输入title，比如**“homewok1”**
-    - 再点击一次**Create pull request**就可以成功提交
-
-![](https://raw.githubusercontent.com/data-journalism/dj2017/gh-pages/homework/chengjunwang/Snip20160908_11.png)
-
+ 
