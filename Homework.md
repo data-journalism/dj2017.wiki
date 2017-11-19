@@ -125,13 +125,13 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2017
 
-## 第五次作业
+## 第四次作业
 - 使用python进行数据清洗练习
 - 代码见：
 
 http://nbviewer.jupyter.org/github/data-journalism/dj2017/blob/master/code/dataCleaningWithPython.ipynb
 
-## 第四次作业 
+## 选做作业 
 - 抓取“中国领导干部数据库”所有个人页面 http://cpc.people.com.cn/gbzl/flcx.html
 - 提取以下部分信息：姓名、简介、出生年月性别、籍贯、民族、毕业院校、学历/学位、入党时间、参加工作时间、主要经历
 - 计算最大出生年、最小出生年、出生年与入党时间的皮尔逊相关系数
