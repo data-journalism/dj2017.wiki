@@ -45,7 +45,7 @@ https://data-journalism.github.io/dj2017/attendance.htm
   - http://datanews.caixin.com/2013/2080/100612712/
   - http://echarts.baidu.com/doc/example/topic/aqi-china/index.html
 
-## 第七次作业
+## 第七次作业 (可以不做）
 - 下载并安装processing https://processing.org/
 - 下载并安装p5.js editor http://p5js.org/download/
 - 下载processing的javascript mode插件 https://github.com/fjenett/javascript-mode-processing/issues/35
@@ -67,7 +67,7 @@ https://data-journalism.github.io/dj2017/attendance.htm
 - 建议（可选）：使用p5.js改写并实现以上完成的咸蛋超人的作品
 
 
-## 第六次作业
+## 第六次作业 
 - 了解和下载echarts http://echarts.baidu.com/tutorial.html#ECharts%20%E7%89%B9%E6%80%A7%E4%BB%8B%E7%BB%8D
 - 使用echarts的方法 http://echarts.baidu.com/tutorial.html#5%20%E5%88%86%E9%92%9F%E4%B8%8A%E6%89%8B%20ECharts
 - 强烈推荐使用**echarts基础模板** http://data-journalism.github.io/echarts3/echarts_0_model_full.html [查看源代码]
