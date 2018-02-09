@@ -91,14 +91,9 @@ https://data-journalism.github.io/dj2017/attendance.htm
 ## 第五次小作业
 - 请采用以下信息制作一个信息图
 
-![https://raw.githubusercontent.com/data-journalism/dj2017/gh-pages/infodesign.png](https://raw.githubusercontent.com/data-journalism/dj2017/gh-pages/infodesign.png)
+![https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png](https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png)
 
-- 将作品放在名为“homework8”的文件夹
-- 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2017
-
-
- - 若图片未显示，可以尝试直接打开这个链接：https://raw.githubusercontent.com/data-journalism/dj2017/gh-pages/infodesign.png
+- 若图片未显示，可以尝试直接打开这个链接：https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png
 
 - 学习html的网站：http://www.w3school.com.cn/
 - 向大家推荐一门R编程课程:https://class.coursera.org/rprog-035/lecture
